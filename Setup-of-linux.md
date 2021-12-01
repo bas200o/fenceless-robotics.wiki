@@ -31,13 +31,23 @@ After a couple of seconds you will be asked `Apply transaction ? [y/N]` press y 
 Because the SDK's have to be compiled you need at least 32GB of ram.  
 If you do not have that much installed you need to make a swap file.
 
+## extra dependencies needed before installation
+Run the command  
+`sudo pacman -S gnuplot graphviz python python-mpi4py python-matplotlib openmpi qt5-x11extras qt5-webkit tk adios2 cgns ffmpeg gdal gl2ps glew hdf5 jsoncpp libarchive libharu liblas lz4 netcdf openimagedenoise openvdb openvr ospray pdal postgresql pugixml proj sqlite unixodbc openvdb utf8cpp vtk jdk-openjdk`
+
+`:: Proceed with installation? [Y/n]` press `y` and `enter`
+
+
 ## Making a swap file
 Run the following commands  
-`sudo fallocate -l 16G /swapfile`  
-`sudo chmod 600 /swapfile`  
-`sudo mkswap /swapfile`  
-`sudo swapon /swapfile`  
-`echo '/swapfile swap swap defaults 0 0' | sudo tee -a /etc/fstab`  
+``` bash
+sudo fallocate -l 16G /swapfile
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile 
+sudo swapon /swapfile
+echo '/swapfile swap swap defaults 0 0' | sudo tee -a /etc/fstab
+```
+
 You now have a 16GB swapfile
 
 # Installing realsense
@@ -46,12 +56,18 @@ You will get the following results.
 
 ![realsense install](https://i.imgur.com/QsEc6Is.png)
 
-Select the `aur/librealsense` option. In this case option 1.  
+Select the 
+```
+aur/librealsense 'version number'
+    Intel® RealSense™ SDK 2.0 is a cross-platform library for Intel® RealSense™ depth cameras (D400 series and the SR300) and the T265 tracking camera.
+
+```
+ In this case option 1.  
 Just enter the number followed by the enter key.
 You will be asked the following :
-* `==> Remove make dependencies after install? [y/N]` press `n` and enter.
+* `==> Remove make dependencies after install? [y/N]` press `n` and `enter`.
 * `==> Diffs to show?` press `n` and enter.
-* `:: Proceed with installation? [Y/n]` press `y` and enter
+* `:: Proceed with installation? [Y/n]` press `y` and `enter`
 
 If you run into problem go to the troubleshooting section of the wiki [here](example.com)
 
@@ -59,7 +75,32 @@ If you run into problem go to the troubleshooting section of the wiki [here](exa
 To use the ZED SDK you need a CUDA capable GPU installed.  
 Go to troubleshooting if you work in a VM [here](example.com)  
 Go to troubleshooting if you have not selected the nvidia drivers at setup [here](example.com)  
-Have an AMD or only intel GPU? Get a thunderbold dock with nvidia GPU or a nvidia gpu for a tower pc recommanded dock is a Razor Core X [link to tweakers.net](https://tweakers.net/pricewatch/1365868/razer-core-x.html)
+Have an AMD or only intel GPU? Get a thunderbold dock with nvidia GPU or a nvidia gpu for a tower pc recommanded dock is a Razor Core X [link to tweakers.net](https://tweakers.net/pricewatch/1365868/razer-core-x.html)  
+
+***
+First install cuda from the pamac  
+`sudo pamac install cuda`  
+Follow the following guide [https://www.stereolabs.com/docs/installation/linux/](https://www.stereolabs.com/docs/installation/linux/)
+![](https://i.imgur.com/XCPN9Eh.png)
+
 
 # Installing PCL
+Run the following command `yay pcl` the following results will show
+
+![pcl yay](https://i.imgur.com/kmA7DIK.png)
+
+select the package  
+```
+aur/pcl 'version number' 
+    A comprehensive open source library for n-D Point Clouds and 3D geometry processing
+```  
+
+In this case number 11
+* `==> Remove make dependencies after install? [y/N]` press `n` and `enter`.
+* `==> Diffs to show?` press `n` and enter.
+* `:: Proceed with installation? [Y/n]` press `y` and `enter`
+
+
+
+
 
