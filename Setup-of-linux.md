@@ -33,21 +33,33 @@ If you do not have that much installed you need to make a swap file.
 
 ## Making a swap file
 Run the following commands  
-`sudo fallocate -l 1G /swapfile`  
+`sudo fallocate -l 16G /swapfile`  
 `sudo chmod 600 /swapfile`  
 `sudo mkswap /swapfile`  
 `sudo swapon /swapfile`  
-`echo '/swapfile swap swap defaults 0 0' | sudo tee -a /etc/fstab`
-
-
-
+`echo '/swapfile swap swap defaults 0 0' | sudo tee -a /etc/fstab`  
+You now have a 16GB swapfile
 
 # Installing realsense
-To install the realsense SDK
+To install the realsense SDK run the following command `yay librealsense`.  
+You will get the following results.
+
+![realsense install](https://i.imgur.com/QsEc6Is.png)
+
+Select the `aur/librealsense` option. In this case option 1.  
+Just enter the number followed by the enter key.
+You will be asked the following :
+* `==> Remove make dependencies after install? [y/N]` press `n` and enter.
+* `==> Diffs to show?` press `n` and enter.
+* `:: Proceed with installation? [Y/n]` press `y` and enter
+
+If you run into problem go to the troubleshooting section of the wiki [here](example.com)
 
 # Installing ZED
-
-
+To use the ZED SDK you need a CUDA capable GPU installed.  
+Go to troubleshooting if you work in a VM [here](example.com)  
+Go to troubleshooting if you have not selected the nvidia drivers at setup [here](example.com)  
+Have an AMD or only intel GPU? Get a thunderbold dock with nvidia GPU or a nvidia gpu for a tower pc recommanded dock is a Razor Core X [link to tweakers.net](https://tweakers.net/pricewatch/1365868/razer-core-x.html)
 
 # Installing PCL
 
