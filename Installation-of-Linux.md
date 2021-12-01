@@ -1,5 +1,5 @@
 # manjaro installation guide
-This guide will be newbie friendly for linux beginners.
+This guide will be newbie friendly for linux beginners.  
 Requirements:
 * x64 compatible cpu
 * internet access
