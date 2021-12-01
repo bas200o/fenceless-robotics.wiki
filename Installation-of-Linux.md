@@ -7,6 +7,10 @@ Requirements:
 * 8 GB minimum RAM (32+ GB when not using swap)
 * 8 GB usb drive (not required for VM)
 
+ZED SDK requirements
+* Nvidia GPU with CUDA support
+* Nvidia proprietary drivers
+
 ## Download Manjaro
 In this guide the manjaro-kde distro will be used: to download Manjaro go to [https://manjaro.org/downloads/official/kde/](https://manjaro.org/downloads/official/kde/)
 
