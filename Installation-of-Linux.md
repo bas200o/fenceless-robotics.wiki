@@ -68,6 +68,8 @@ You should now see the following page just wait.
 Grab a cup of tea or a beer if that is more your thing sit back and relax.
 ![install page manjaro](https://i.imgur.com/MwvAk1K.png)
 
+![done](https://i.imgur.com/0Rgww4r.png)
+
 When the install is done reboot the computer.
 
 
