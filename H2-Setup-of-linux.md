@@ -7,7 +7,7 @@ Run the following commands
 `sudo apt-get update`  
 `sudo apt-get upgrade`  
 
-`sudo apt-get install librealsense2-dkms librealsense2-utils libpcl-dev libopencv-dev python3-opencv`  
+`sudo apt-get install librealsense2-dkms librealsense2-utils libpcl-dev libopencv-dev python3-opencv build-essential`  
 
 
 # Updating the Manjaro system
