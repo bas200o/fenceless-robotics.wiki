@@ -16,17 +16,6 @@ get ubuntu here:
 [https://ubuntu.com/download/desktop/thank-you?version=20.04.3&architecture=amd64](https://ubuntu.com/download/desktop/thank-you?version=20.04.3&architecture=amd64)
 installation is the same as the manjaro install
 
-## install packages
-Install visual studio code from [here https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64](https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64)
-
-Run the following commands
-`sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE || sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE`
-`sudo add-apt-repository "deb https://librealsense.intel.com/Debian/apt-repo $(lsb_release -cs) main" -u`
-`sudo apt-get update`
-`sudo apt-get upgrade`
-
-`sudo apt-get install librealsense2-dkms librealsense2-utils libpcl-dev libopencv-dev python3-opencv`
-
 # manjaro installation guide
 This guide will be newbie friendly for linux beginners.  
 Requirements:
