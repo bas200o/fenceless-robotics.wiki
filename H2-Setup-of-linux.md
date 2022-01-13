@@ -1,4 +1,4 @@
-#Ubuntu
+# Ubuntu
 ## install packages
 Install visual studio code from [here https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64](https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64)
 
