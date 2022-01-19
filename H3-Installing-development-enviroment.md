@@ -1,5 +1,6 @@
 # ubuntu
-Install visual studio code from [here https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64](https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64)
+Install visual studio code from [here https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64](https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64)  
+Just dubbleclick to run and install  
 
 ## Installing VS-code extentions
 Open vs code:
